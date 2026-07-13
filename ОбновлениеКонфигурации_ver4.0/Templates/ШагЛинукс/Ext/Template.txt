@@ -1,0 +1,10 @@
+﻿STEP="[ИДЕНТИФИКАТОР_ШАГА]"
+[БЛОК_OUT]
+[БЛОК_RESULT]
+echo "[$(date)] BEGIN $STEP" >> "$MASTER"
+[ЛОГ_OUT]
+[ЛОГ_RESULT]
+$XVFB_PREFIX [КОМАНДА]
+if [ $? -ne 0 ]; then fail; fi
+echo "[$(date)] OK $STEP" >> "$MASTER"
+tg_send "$BASE_NAME: Шаг $STEP выполнен!"

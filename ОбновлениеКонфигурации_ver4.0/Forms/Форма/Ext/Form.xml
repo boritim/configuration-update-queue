@@ -1,0 +1,903 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Group>HorizontalIfPossible</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1" DisplayImportance="VeryLow">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаКнопки" id="81">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа кнопки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа кнопки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКнопкиРасширеннаяПодсказка" id="82"/>
+			<ChildItems>
+				<Button name="ФормаЗапустить" id="46">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>Form.Command.Запустить</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.GenerateReport</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаЗапуститьРасширеннаяПодсказка" id="47"/>
+				</Button>
+				<Button name="ФормаСформироватьСкрипт" id="53">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>Form.Command.СформироватьСкрипт</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.GanttChart</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаСформироватьСкриптРасширеннаяПодсказка" id="54"/>
+				</Button>
+				<Button name="ФормаСохранитьНастройки" id="51">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>Form.Command.СохранитьНастройки</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.SaveReportSettings</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаСохранитьНастройкиРасширеннаяПодсказка" id="52"/>
+				</Button>
+				<Button name="ФормаЗагрузитьНастройки" id="55">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>Form.Command.ЗагрузитьНастройки</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.Setting</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаЗагрузитьНастройкиРасширеннаяПодсказка" id="56"/>
+				</Button>
+				<Button name="ФормаОткрытьПапкуЛогов" id="79">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>Form.Command.ОткрытьПапкуЛогов</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.OpenFile</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаОткрытьПапкуЛоговРасширеннаяПодсказка" id="80"/>
+				</Button>
+				<Button name="ФормаПоказатьПоследнийЛог" id="77">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>Form.Command.ПоказатьПоследнийЛог</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.ExecuteTask</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="ФормаПоказатьПоследнийЛогРасширеннаяПодсказка" id="78"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОбщая" id="71">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общая</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа общая</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛогинПароль" id="69">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="ГруппаЛогинПарольРасширеннаяПодсказка" id="70"/>
+					<ChildItems>
+						<InputField name="Логин" id="19">
+							<DataPath>Логин</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЛогинКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ЛогинРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="Пароль" id="38">
+							<DataPath>Пароль</DataPath>
+							<PasswordMode>true</PasswordMode>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПарольКонтекстноеМеню" id="39"/>
+							<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="40"/>
+						</InputField>
+						<InputField name="ПутьКИсполняемомуФайлу" id="48">
+							<DataPath>ПутьКИсполняемомуФайлу</DataPath>
+							<ChoiceButton>true</ChoiceButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПутьКИсполняемомуФайлуКонтекстноеМеню" id="49"/>
+							<ExtendedTooltip name="ПутьКИсполняемомуФайлуРасширеннаяПодсказка" id="50"/>
+							<Events>
+								<Event name="StartChoice">ПутьКИсполняемомуФайлуНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПутьКИнформационнойБазе" id="41">
+							<DataPath>ПутьКИнформационнойБазе</DataPath>
+							<ChoiceButton>false</ChoiceButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПутьКИнформационнойБазеКонтекстноеМеню" id="42"/>
+							<ExtendedTooltip name="ПутьКИнформационнойБазеРасширеннаяПодсказка" id="43"/>
+						</InputField>
+						<Button name="ПоказатьТелеграммДанные" id="115">
+							<Type>UsualButton</Type>
+							<Representation>PictureAndText</Representation>
+							<CommandName>Form.Command.ПоказатьТелеграммДанные</CommandName>
+							<Picture>
+								<xr:Ref>StdPicture.Information</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки оповещений</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ПоказатьТелеграммДанныеРасширеннаяПодсказка" id="116"/>
+						</Button>
+						<UsualGroup name="ГруппаНастройкиОповещений" id="117">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа настройки оповещений</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа настройки оповещений</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастройкиОповещенийРасширеннаяПодсказка" id="118"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользоватьТелеграмм" id="125">
+									<DataPath>ИспользоватьТелеграмм</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Использовать оповещения</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="ИспользоватьТелеграммКонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="ИспользоватьТелеграммРасширеннаяПодсказка" id="127"/>
+								</CheckBoxField>
+								<InputField name="ТелеграммТокен" id="119">
+									<DataPath>ТелеграммТокен</DataPath>
+									<PasswordMode>true</PasswordMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТелеграммТокенКонтекстноеМеню" id="120"/>
+									<ExtendedTooltip name="ТелеграммТокенРасширеннаяПодсказка" id="121"/>
+								</InputField>
+								<InputField name="ТелеграммАйди" id="122">
+									<DataPath>ТелеграммАйди</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ТелеграммАйдиКонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="ТелеграммАйдиРасширеннаяПодсказка" id="124"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОбщиеНастройки" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Общие настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Collapsible</Behavior>
+					<ExtendedTooltip name="ГруппаОбщиеНастройкиРасширеннаяПодсказка" id="76"/>
+					<ChildItems>
+						<CheckBoxField name="ВариантРаботыБазы" id="66">
+							<DataPath>ВариантРаботыБазы</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Запустить обновление на</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>При выборе параметра весь процесс обновления: скрипт, запуск конфигуратора и предприятия, будет начат на сервере.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Tumbler</CheckBoxType>
+							<EditFormat>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>БЛ=Клиент; БИ=Сервер</v8:content>
+								</v8:item>
+							</EditFormat>
+							<ContextMenu name="ВариантРаботыБазыКонтекстноеМеню" id="67"/>
+							<ExtendedTooltip name="ВариантРаботыБазыРасширеннаяПодсказка" id="68"/>
+							<Events>
+								<Event name="OnChange">ВариантРаботыБазыПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="АутентификацияОС" id="91">
+							<DataPath>АутентификацияОС</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Определяет режим использования аутентификации операционной системы при запуске обновления.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="АутентификацияОСКонтекстноеМеню" id="92"/>
+							<ExtendedTooltip name="АутентификацияОСРасширеннаяПодсказка" id="93"/>
+						</CheckBoxField>
+						<CheckBoxField name="ОптимизированныйМеханизмРеструктуризации" id="63">
+							<DataPath>ОптимизированныйМеханизмРеструктуризации</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Оптимизированный механизм реструктуризации (v2)</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Определяет используемый механизм реструктуризации. При выборе ОМР будет произведена проверка - установлена ли JAVA в системе.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОптимизированныйМеханизмРеструктуризацииКонтекстноеМеню" id="64"/>
+							<ExtendedTooltip name="ОптимизированныйМеханизмРеструктуризацииРасширеннаяПодсказка" id="65"/>
+						</CheckBoxField>
+						<CheckBoxField name="ОбновлениеКонфигурацииНаСервере" id="85">
+							<DataPath>ОбновлениеКонфигурацииНаСервере</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обновление (реструктуризация) будет выполняться на сервере (имеет смысл только в клиент-серверном варианте работы). Конфликтует с параметром "Серверный контекст".</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОбновлениеКонфигурацииНаСервереКонтекстноеМеню" id="86"/>
+							<ExtendedTooltip name="ОбновлениеКонфигурацииНаСервереРасширеннаяПодсказка" id="87"/>
+						</CheckBoxField>
+						<CheckBoxField name="ПредупрежденияКакОшибки" id="103">
+							<DataPath>ПредупрежденияКакОшибки</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все предупредительные сообщения будут трактоваться как ошибки.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПредупрежденияКакОшибкиКонтекстноеМеню" id="104"/>
+							<ExtendedTooltip name="ПредупрежденияКакОшибкиРасширеннаяПодсказка" id="105"/>
+						</CheckBoxField>
+						<CheckBoxField name="ЗавершениеАктивныхСеансов" id="106">
+							<DataPath>ЗавершениеАктивныхСеансов</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Завершение активных сеансов в случае необходимости установки эксклюзивной блокировки информационной базы.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ЗавершениеАктивныхСеансовКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="ЗавершениеАктивныхСеансовРасширеннаяПодсказка" id="108"/>
+						</CheckBoxField>
+						<CheckBoxField name="ИспользоватьXvfb" id="88">
+							<DataPath>ИспользоватьXvfb</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Только для LINUX. Требуется наличие установленого X Virtual Framebuffer. Позволяет запускать обновление на сервере linux без графической оболочки.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользоватьXvfbКонтекстноеМеню" id="89"/>
+							<ExtendedTooltip name="ИспользоватьXvfbРасширеннаяПодсказка" id="90"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ФайлыКонфигураций" id="22">
+			<Representation>Tree</Representation>
+			<HorizontalLines>false</HorizontalLines>
+			<VerticalLines>false</VerticalLines>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>ФайлыКонфигураций</DataPath>
+			<ContextMenu name="ФайлыКонфигурацийКонтекстноеМеню" id="23">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ДобавитьПутьКФайлуКонфигурации" id="44">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ДобавитьПутьКФайлуКонфигурации</CommandName>
+						<Picture>
+							<xr:Ref>StdPicture.CloneListItem</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Добавить путь к файлу конфигурации (верхний уровень)</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ДобавитьПутьКФайлуКонфигурацииРасширеннаяПодсказка" id="45"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийКонтекстноеМенюДобавитьПутьКФайлуРасширения" id="128">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ДобавитьПутьКФайлуРасширения</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Добавить путь к файлу расширения (второй уровень)</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ФайлыКонфигурацийКонтекстноеМенюДобавитьПутьКФайлуРасширенияРасширеннаяПодсказка" id="129"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийКонтекстноеМенюПереместитьВверх" id="111">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ФайлыКонфигураций.StandardCommand.MoveUp</CommandName>
+						<ExtendedTooltip name="ФайлыКонфигурацийКонтекстноеМенюПереместитьВверхРасширеннаяПодсказка" id="112"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийКонтекстноеМенюПереместитьВниз" id="113">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ФайлыКонфигураций.StandardCommand.MoveDown</CommandName>
+						<ExtendedTooltip name="ФайлыКонфигурацийКонтекстноеМенюПереместитьВнизРасширеннаяПодсказка" id="114"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийКонтекстноеМенюУдалить" id="109">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ФайлыКонфигураций.StandardCommand.Delete</CommandName>
+						<Picture>
+							<xr:Ref>StdPicture.Delete</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Удалить строку</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ФайлыКонфигурацийКонтекстноеМенюУдалитьРасширеннаяПодсказка" id="110"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="ФайлыКонфигурацийКоманднаяПанель" id="24">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ФайлыКонфигурацийДобавитьПутьКФайлуКонфигурации" id="130">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ДобавитьПутьКФайлуКонфигурации</CommandName>
+						<ExtendedTooltip name="ФайлыКонфигурацийДобавитьПутьКФайлуКонфигурацииРасширеннаяПодсказка" id="131"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийДобавитьПутьКФайлуРасширения" id="132">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ДобавитьПутьКФайлуРасширения</CommandName>
+						<ExtendedTooltip name="ФайлыКонфигурацийДобавитьПутьКФайлуРасширенияРасширеннаяПодсказка" id="133"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийПереместитьВверх" id="134">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ФайлыКонфигураций.StandardCommand.MoveUp</CommandName>
+						<ExtendedTooltip name="ФайлыКонфигурацийПереместитьВверхРасширеннаяПодсказка" id="135"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийПереместитьВниз" id="136">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ФайлыКонфигураций.StandardCommand.MoveDown</CommandName>
+						<ExtendedTooltip name="ФайлыКонфигурацийПереместитьВнизРасширеннаяПодсказка" id="137"/>
+					</Button>
+					<Button name="ФайлыКонфигурацийУдалить" id="138">
+						<Type>CommandBarButton</Type>
+						<Representation>Picture</Representation>
+						<CommandName>Form.Item.ФайлыКонфигураций.StandardCommand.Delete</CommandName>
+						<RepresentationInContextMenu>None</RepresentationInContextMenu>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
+						<ExtendedTooltip name="ФайлыКонфигурацийУдалитьРасширеннаяПодсказка" id="139"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ФайлыКонфигурацийРасширеннаяПодсказка" id="25"/>
+			<SearchStringAddition name="ФайлыКонфигурацийСтрокаПоиска" id="26">
+				<AdditionSource>
+					<Item>ФайлыКонфигураций</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ФайлыКонфигурацийСтрокаПоискаКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="ФайлыКонфигурацийСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ФайлыКонфигурацийСостояниеПросмотра" id="29">
+				<AdditionSource>
+					<Item>ФайлыКонфигураций</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ФайлыКонфигурацийСостояниеПросмотраКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ФайлыКонфигурацийСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ФайлыКонфигурацийУправлениеПоиском" id="32">
+				<AdditionSource>
+					<Item>ФайлыКонфигураций</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ФайлыКонфигурацийУправлениеПоискомКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ФайлыКонфигурацийУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<CheckBoxField name="ФайлыКонфигурацийИсполнено" id="60">
+					<DataPath>ФайлыКонфигураций.Исполнено</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ФайлыКонфигурацийИсполненоКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="ФайлыКонфигурацийИсполненоРасширеннаяПодсказка" id="62"/>
+				</CheckBoxField>
+				<InputField name="ФайлыКонфигурацийПутиКФайлам" id="35">
+					<DataPath>ФайлыКонфигураций.ПутьКФайлу</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ФайлыКонфигурацийПутиКФайламКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ФайлыКонфигурацийПутиКФайламРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ФайлыКонфигурацийИмяРасширения" id="57">
+					<DataPath>ФайлыКонфигураций.ИмяРасширения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<DropListButton>true</DropListButton>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ФайлыКонфигурацийИмяРасширенияКонтекстноеМеню" id="58"/>
+					<ExtendedTooltip name="ФайлыКонфигурацийИмяРасширенияРасширеннаяПодсказка" id="59"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:ExternalDataProcessorObject.ОбновлениеКонфигурации</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПутьКИнформационнойБазе" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к информационной базе</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="Логин" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Логин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="Пароль" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="ФайлыКонфигураций" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Файлы конфигураций</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ПутьКФайлу" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Путь к файлу</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+					<FillCheck>ShowError</FillCheck>
+				</Column>
+				<Column name="ИмяРасширения" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя расширения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Исполнено" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исполнено</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПутьКИсполняемомуФайлу" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к исполняемому файлу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="ОптимизированныйМеханизмРеструктуризации" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оптимизированный механизм реструктуризации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВариантРаботыБазы" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сервер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПутьКПоследнимЛогам" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к последним логам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОбновлениеКонфигурацииНаСервере" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновление конфигурации на сервере</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьXvfb" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать xvfb</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АутентификацияОС" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аутентификация ОС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТелеграммАйди" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Телеграмм айди</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТелеграммТокен" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Телеграмм токен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПредупрежденияКакОшибки" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Предупреждения как ошибки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗавершениеАктивныхСеансов" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Завершение активных сеансов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьТелеграмм" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать телеграмм</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ДобавитьПутьКФайлуКонфигурации" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить путь к файлу конфигурации</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить путь к файлу конфигурации</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CloneListItem</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ДобавитьПутьКФайлуКонфигурации</Action>
+		</Command>
+		<Command name="Запустить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запустить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запустить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Запустить</Action>
+		</Command>
+		<Command name="СохранитьНастройки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьНастройки</Action>
+		</Command>
+		<Command name="СформироватьСкрипт" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать скрипт</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать скрипт</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СформироватьСкрипт</Action>
+		</Command>
+		<Command name="ЗагрузитьНастройки" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьНастройки</Action>
+		</Command>
+		<Command name="ПоказатьПоследнийЛог" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать последний лог</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать последний лог</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьПоследнийЛог</Action>
+		</Command>
+		<Command name="ОткрытьПапкуЛогов" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть папку логов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть папку логов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьПапкуЛогов</Action>
+		</Command>
+		<Command name="ПоказатьТелеграммДанные" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать телеграмм данные</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать телеграмм данные</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьТелеграммДанные</Action>
+		</Command>
+		<Command name="ДобавитьПутьКФайлуРасширения" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить путь к файлу расширения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить путь к файлу расширения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.DataCompositionNewNestedScheme</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ДобавитьПутьКФайлуРасширения</Action>
+		</Command>
+	</Commands>
+</Form>
